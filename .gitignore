@@ -19,3 +19,4 @@ appsettings.*.Local.json
 *.pfx
 *.pem
 *.local.bicepparam
+**/scratch/
